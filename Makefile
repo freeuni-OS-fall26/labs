@@ -138,7 +138,10 @@ UPROGS=\
 	$U/_kill\
 	$U/_ln\
 	$U/_ls\
+	$U/_spin\
 	$U/_mkdir\
+	$U/_exp\
+	$U/_vuln\
 	$U/_rm\
 	$U/_sh\
 	$U/_stressfs\
